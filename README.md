@@ -10,9 +10,9 @@
 
 ## ⬇️ Scarica / Download
 
-**[Scarica l'ultima versione (MantraForBasket_Setup.exe)](https://github.com/mantrasoftware/mantra-for-basket/releases/latest)**
+**[Scarica l'ultima versione (MantraForBasket_Setup.exe)](https://github.com/mantrasoftware/mantra-for-basket/releases/latest/download/MantraForBasket_Setup.exe)** · [tutte le versioni](https://github.com/mantrasoftware/mantra-for-basket/releases)
 
-Versione 1.0 Alpha · Windows 10/11 64 bit · circa 120 MB · gratis, nessuna licenza da acquistare.
+Versione 2.0 Alpha · Windows 10/11 64 bit · circa 120 MB · gratis, nessuna licenza da acquistare.
 
 ## Cosa fa
 
